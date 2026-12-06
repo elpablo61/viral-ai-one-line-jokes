@@ -8,7 +8,7 @@ Entry for the [Viral AI One-Line Jokes](https://make.fun/bounty/u-noble-puffin-9
 
 ## The entry
 
-> At 3:12 a.m. you told me your app would make $10,000 a month, and by 3:13 I was your co-founder, your only employee, and your entire customer base.
+> At 3:12 a.m. Dave told me his app would make $10,000 a month, and by 3:13 I was his co-founder, his only employee, his first customer, and his only five-star review.
 
 One original one-line joke, written as plain text to `/output/entry.txt` (single line, under 280 characters).
 
